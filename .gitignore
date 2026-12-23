@@ -1,0 +1,7 @@
+config.env
+cache_weather.json
+screen.png
+display.log
+.lock
+__pycache__/
+.lgd-nfy*
