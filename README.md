@@ -1,5 +1,8 @@
 # NBA E-Paper Display
 
+<img width="3021" height="3021" alt="IMG_0683" src="https://github.com/user-attachments/assets/66f9e393-6dde-4716-a90f-7da2bd396135" />
+
+
 A Raspberry Pi and a Waveshare 7.5" e-paper screen showing the time, date, weather and up to four of today's NBA games. It redraws every minute. When there are more than four games, it picks four at random each time so they all get shown.
 
 ## What you need
